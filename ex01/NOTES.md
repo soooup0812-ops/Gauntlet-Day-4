@@ -1,0 +1,1 @@
+Map was selected to utilize container ordering without manually sorting. Map also has find() function to perform checks without modifying the data structure.
